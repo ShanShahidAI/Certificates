@@ -13,6 +13,17 @@ Cisco Networking Academy course archive in chronological order. These are course
 | 05 | [C++ Advanced](cisco/05-cpp-advanced/) | 2026-12-08 | `0eecb8cb-99a3-4df6-9ef0-8c3d9c3f7756` | Pending; original PDF/PNG pending | [Cisco](https://www.netacad.com/recognitions/verify/0eecb8cb-99a3-4df6-9ef0-8c3d9c3f7756) |
 | 06 | [Python Essentials 2](cisco/06-python-essentials-2/) | 2026-12-09 | `8bf852fb-4f23-44a4-994c-cde6c31330b5` | Pending; original PDF/PNG pending | [Cisco](https://www.netacad.com/recognitions/verify/8bf852fb-4f23-44a4-994c-cde6c31330b5) |
 
+## Competition certificates — evidence pending
+
+The repository owner reported two additional competition certificates on [LinkedIn](https://www.linkedin.com/in/shan-shahid-ai). The original attachments could not be retrieved during this audit. These are pending intake entries, not verified certificates, and are not included in the six Cisco course records above.
+
+| Competition (owner-reported name) | Original certificate | Details |
+|---|---|---|
+| Nexcon AMD | Pending upload | Exact event title, issuer, date and award/participation details pending source document |
+| Capital Youth | Pending upload | Exact certificate title, issuer, date and award/participation details pending source document |
+
+Original certificate files should be archived separately from Cisco course completions under `competitions/` after inspecting the source documents.
+
 ## Naming convention
 
 `cisco/NN-course-slug/NN-course-slug-certificate.pdf` and `NN-course-slug-certificate.png`. Badges and existing WebP previews are identified separately. Every folder includes a README and JSON credential record. Missing binaries are explicitly marked pending.
